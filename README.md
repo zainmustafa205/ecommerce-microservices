@@ -94,12 +94,12 @@ This project simulates how a real e-commerce backend is built at an industrial s
 Services **must** be started in this order — each depends on the one before it being registered with Eureka:
 
 ```
-1. eureka-server     (8761)  →  mvn spring-boot:run
-2. api-gateway       (8080)  →  mvn spring-boot:run
-3. user-service      (8081)  →  mvn spring-boot:run
-4. product-service   (8082)  →  mvn spring-boot:run
-5. order-service     (8083)  →  mvn spring-boot:run
-6. payment-service   (8084)  →  mvn spring-boot:run
+1. eureka-server     (8761)  →  ./mvnw.cmd spring-boot:run
+2. api-gateway       (8080)  →  ./mvnw.cmd spring-boot:run
+3. user-service      (8081)  →  ./mvnw.cmd spring-boot:run
+4. product-service   (8082)  →  ./mvnw.cmd spring-boot:run
+5. order-service     (8083)  →  ./mvnw.cmd spring-boot:run
+6. payment-service   (8084)  →  ./mvnw.cmd spring-boot:run
 ```
 
 Each service requires its own SQL Server database created beforehand (see each repo's README for the exact `CREATE DATABASE` statement and required environment variables — `DB_USERNAME`, `DB_PASSWORD`, `JWT_SECRET`).
